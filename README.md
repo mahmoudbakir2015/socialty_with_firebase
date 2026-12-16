@@ -1,16 +1,24 @@
-# socialty_with_firebase
+# 💬 Socialty
 
-A new Flutter project.
+**Feed** · **Profile** · **One-to-one chat**
 
-## Getting Started
+Browse the feed, open a profile, or go to chat. Socialty is a Flutter social app project with Firestore code for one-to-one messages.
 
-This project is a starting point for a Flutter application.
+## From the feed to chat
 
-A few resources to get you started if this is your first Flutter project:
+- Sign-in with email, Google or Facebook (firebase_auth, google_sign_in, flutter_facebook_auth)
+- Home feed with posting, plus profile and search screens
+- One-to-one chat backed by Cloud Firestore
+- firebase_storage and firebase_messaging included
+- BLoC (Cubit) state management
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+## 🛠️ Try it locally
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+From the project root, try the commands below. Startup has not been tested for this README.
+
+```bash
+flutter pub get
+flutter run
+```
+
+> The repository includes Android Firebase configuration. Check the setup for your target platform before running.
